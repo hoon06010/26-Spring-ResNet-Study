@@ -315,21 +315,46 @@ VGG-16의 마지막 feature map [512,7,7]을 flatten하면 25,088차원이고 40
 
 ## 부록 B — 자료 → R 매핑
 
+각 자료의 절이 최소 1개 R에 매핑됩니다. R 항목의 `자료 좌표` 줄이 역방향 매핑입니다.
+
 | 자료 절 | 담당 R |
 | --- | --- |
-| 치트시트 §0 | R04 R05 |
-| 치트시트 §1 | R05 R08 |
-| 치트시트 §2 | R07 R06 |
-| 치트시트 §3 | R12 |
-| 치트시트 §4 | R16 |
-| 치트시트 §5 | R15 |
-| 치트시트 §6 | R17 |
-| 퀴즈 Q1~Q3 | R02/R10, R03/R04, R08 |
-| 퀴즈 Q4/Q5 | R12, R15 |
-| 노트북 N-1~N-30 | R04~R17 (세부 대응은 쿡북/노트북 주석) |
+| 치트시트 §0 Residual Learning | R04 R05 |
+| 치트시트 §1 Shortcut 연결 방식 (Option A/B) | R05 R08 |
+| 치트시트 §2 Basic Residual Block | R07 R06 |
+| 치트시트 §3 Bottleneck Block | R12 |
+| 치트시트 §4 Stage 구조와 Downsampling | R16 |
+| 치트시트 §5 CIFAR-10 코드에서 다르게 구현한 부분 | R15 |
+| 치트시트 §6 Global Average Pooling | R17 |
+| 쿡북 `[C0]` 먼저 읽기 — nn.Module | (구현 준비, R 없음) |
+| 쿡북 `[C1]` Shortcut Option A (Slicing / Zero Padding) | R08 R15 |
+| 쿡북 `[C2]` Shortcut Option B (Projection) | R05 R08 |
+| 쿡북 `[C3]` BasicBlockV1 (Conv / BN / ReLU / ShortCut) | R06 R07 R09 |
+| 쿡북 `[C4]` BottleneckV1 | R12 |
+| 쿡북 `[C5-1]` Model Stem | R15 |
+| 쿡북 `[C5-2]` Layer Stacking | R16 |
+| 쿡북 `[C5-3]` Final Classification | R17 |
+| 쿡북 `[C6]` CIFAR Factory (depth = 6n+2) | R15 |
+| 퀴즈 `[Q1]` degradation vs overfitting | R02 R10 |
+| 퀴즈 `[Q2]` H(x) → F(x) | R03 R04 |
+| 퀴즈 `[Q3]` Option A/B/C, C를 버린 이유 | R08 |
+| 퀴즈 `[Q4]` Bottleneck, identity가 중요한 이유 | R12 |
+| 퀴즈 `[Q5]` 6n+2, identity 고정 | R15 |
+| 모범답안 `[A1]`~`[A5]` | 위 Q1~Q5와 동일 |
+| 노트북 `[N-1]`~`[N-4]` ShortcutZeroPad | R05 R08 R15 |
+| 노트북 `[N-5]` `[N-6]` ShortcutProjection | R05 R08 R09 |
+| 노트북 `[N-7]`~`[N-17]` BasicBlockV1 | R04 R05 R06 R07 |
+| 노트북 `[N-18]`~`[N-21]` stage 채널·stride | R16 |
+| 노트북 `[N-22]` GAP+FC | R17 |
+| 노트북 `[N-23]`~`[N-27]` _make_layer | R12 R16 |
+| 노트북 `[N-28]`~`[N-30]` resnet_cifar (6n+2) | R15 |
+| 노트북 train/eval + degradation 재현 셀 | R02 R09 R10 R13 |
 | 리그전 FIXED/TUNE | R13 R14 R15 |
 
-R01은 동기 전용이라 자료 참조가 없습니다.
+> R01은 유일하게 자료 참조가 없습니다 — 동기 전용 항목이라 정상입니다.
+
+> 이 표는 **현재 번호 기준**입니다. 쿡북은 `[C0]`~`[C6]`, 노트북은 `[N-1]`~`[N-30]`,
+> 퀴즈는 `[Q1]`~`[Q5]`, 모범답안은 `[A1]`~`[A5]`가 실제로 문서에 박혀 있는 앵커입니다.
 
 ---
 
