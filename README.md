@@ -24,7 +24,7 @@ A.ing 주니어 트랙 ResNet 세션은 ResNet에 대한 근본적인 이해를 
 
 Week1 자료 3종(통합 개념/퀴즈/모범답안)은 각자 영어 논문만 참조하기 때문에, 논문을 못 읽으면 전부 파편이 됩니다.
 그래서 **통합 개념 문서** [`Week 1/Week1_ResNet_Study.md`](Week%201/Week1_ResNet_Study.md)를 하나 두고 배경·논문 좌표·치트시트를 그쪽에 담았습니다.
-입구는 같은 문서의 [0. 이 파일 사용법](Week%201/Week1_ResNet_Study.md#0-이-파일-사용법)입니다. 이 문서가 무엇을 먼저, 어디까지 볼지 정합니다.
+입구는 같은 문서의 [이 글의 구성](Week%201/Week1_ResNet_Study.md#이-파일의-구성)입니다. 이 문서가 무엇을 먼저, 어디까지 볼지 정합니다.
 
 ```text
             [통합] Week1_ResNet_Study.md
