@@ -1,16 +1,4 @@
-# ResNet (He et al., 2016) 질문 정리 (Questions Only)
-
-각 문항의 `> 허브:` 표기는 [논문 가이드](resnet_paper_guide.md)의 R 항목을 가리킵니다. 답은 [퀴즈_모범답안](resnet_questions_sample_answer.md).
-
-각 문항 머리에 `> 근거:`로 **개념은 [치트시트](A.ing_resnet_cheat_sheet.md) `[CS§n]`, 구현은 [쿡북](../Week%202/resnet_cookbook.md) `[Cn-m]`, 코드는 노트북 `[N-k]`** 좌표를 함께 답니다. 막히면 그 좌표부터 다시 읽으시면 됩니다.
-
-**Week 1은 Q1~Q3입니다.** Q4(bottleneck)/Q5(6n+2)는 Week 2 미리보기입니다. 시작 순서는 [00_START_HERE](00_START_HERE.md).
-
-
-[source: sources/resnet-study/Week 1/resnet_questions.md]
-
-> *Deep Residual Learning for Image Recognition* 기반 문제 정리  
-> (모범답안 제외 버전)
+# Week 1 — 퀴즈 (Q1~Q5)
 
 **난이도 표기** — 소문항마다 붙어 있습니다.
 

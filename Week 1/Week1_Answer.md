@@ -1,13 +1,4 @@
-# ResNet (He et al., 2016) 핵심 Q&A 정리
-
-문항은 [퀴즈](resnet_questions.md). 각 절의 `> 허브:` 표기는 [논문 가이드](resnet_paper_guide.md)의 R 항목을 가리킨다.
-
-`> 근거:` 줄은 [퀴즈](resnet_questions.md)의 같은 문항과 동일한 좌표다 — 개념은 [치트시트](A.ing_resnet_cheat_sheet.md) `[CS§n]`, 구현은 [쿡북](../Week%202/resnet_cookbook.md) `[Cn-m]`, 코드는 노트북 `[N-k]`.
-
-**Week 1은 A1~A3입니다.** A4(bottleneck)/A5(6n+2)는 Week2 미리보기입니다. 시작 순서는 [00_START_HERE](00_START_HERE.md).
-
-
-[source: sources/resnet-study/Week 1/resnet_questions_sample_answer.md]
+# Week 1 — 모범답안 (A1~A5)
 
 ## 1) Degradation 문제는 Overfitting과 어떻게 다릅니까?  `[A1]`
 
