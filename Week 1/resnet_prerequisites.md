@@ -1,13 +1,15 @@
 # 00. 선수자료 — ResNet 이전에 알아야 할 것
 
-각 절의 `다리 →` 표시는 [논문 가이드](resnet_paper_guide.md)의 R 항목으로 이어진다.
+시작 순서는 [00_START_HERE](00_START_HERE.md)입니다. 각 절의 `다리 →` 표시는 [논문 가이드](resnet_paper_guide.md)의 R 항목으로 이어진다.
 
 스터디 운영 정보는 스터디 소개(README.md)와 참여규칙(rules.md)에 있다.
 
+**Week 1에서 필요한 절:** Chapter 1 전체, Chapter 2의 1~2, Chapter 3의 1·2·6·7, Chapter 5의 3~6입니다. Chapter 4(평가/과적합/증강/드롭아웃), Chapter 5의 7~8, Chapter 2의 3~5(운동량/RMSProp/Adam)는 Week 2 이후나 필요할 때 보세요. 전체를 순서대로 읽을 필요 없습니다.
 
-[source: sources/resnet-study/Week 1/A.ing_resnet_week1_appendix.md]
 
-원래 "Week1 Appendix"라는 이름이었지만 내용이 전부 일반 딥러닝 배경이라 **선수자료**로 개명하고 맨 앞으로 옮겼다.
+[source: sources/resnet-study/Week 1/resnet_prerequisites.md]
+
+원래 "Week1 Appendix"라는 이름이었지만 내용이 전부 일반 딥러닝 배경이라 이 문서(선수자료)로 개명해 맨 앞으로 옮겼다. README 폴더 목록의 `A.ing_resnet_week1_appendix.md`는 삭제됐고, 이 문서가 그 자리를 대신한다.
 각 절 아래 `다리 →` 표시는 그 개념이 ResNet 자료의 어디로 이어지는지 가리킨다.
 
 **공용 층과의 관계** — 이 문서와 겹치는 부분이 있지만 다루는 각도가 달라 통합하지 않았다:

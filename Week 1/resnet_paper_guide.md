@@ -8,6 +8,21 @@
 ## 이 폴더의 문서
 
 시작 전 배경은 [선수자료](resnet_prerequisites.md). 개념 요약은 [치트시트](A.ing_resnet_cheat_sheet.md), 구현 API는 [쿡북](../Week%202/resnet_cookbook.md),
+시작은 [00_START_HERE](00_START_HERE.md)입니다. Week 1은 전체 17개 R을 읽는 단계가 아니라, 아래 8개만 읽는 단계입니다. 나머지는 Week 2/3에서 다시 등장합니다.
+
+| R | 제목 | Week 1에서 확인할 것 |
+| --- | --- | --- |
+| [R01](#r01-깊이는-왜-중요한가) | 깊이는 왜 중요한가 | 층이 늘면 왜 좋아지는가, 근거는 이론인가 실험인가 |
+| [R02](#r02-degradation--overfitting) | Degradation ≠ Overfitting | training error까지 오르는가, 왜 최적화 문제인가 |
+| [R03](#r03-구성적-해constructed-solution-논증) | 구성적 해 논증 | "쌓으면 나빠진다"에 대한 반론의 구조 |
+| [R04](#r04-hx-대신-fxhx−x) | H(x) 대신 F(x)=H(x)−x | 재매개화와 F=0이 쉬운 이유 |
+| [R05](#r05-덧셈이-성립하려면-차원이-같아야-한다-식1식2) | 덧셈이 성립하려면 차원이 같아야 | Eqn 1·2와 add 가능 조건 |
+| [R08](#r08-option-abc--세-가지-차원-맞추기와-그-비용) | Option A/B/C | 세 방식, 비용, C를 버린 이유 |
+| [R10](#r10-degradation은-vanishing-gradient가-아니다) | degradation은 vanishing gradient가 아니다 | 배제 논증 |
+| [R11](#r11-residual-net의-결과) | Residual net의 결과 | plain 대비 ResNet의 역전 |
+
+Q1~Q3는 이 8개로 충분합니다. Q4(R12)/Q5(R15)는 Week 2 미리보기라 Week 1 퀴즈가 아닙니다.
+
 확인 문제는 [퀴즈](resnet_questions.md)와 [퀴즈_모범답안](resnet_questions_sample_answer.md). 노트북은 [빈칸](../Week%202/Aing_resnet_from_scratch_blank.ipynb)과 [정답](../Week%202/Aing_resnet_from_scratch_answer.ipynb), 튜닝은 [리그전](../Week%203/Aing_league_ResNet_CIFAR10.ipynb).
 
 ## 참조 문법

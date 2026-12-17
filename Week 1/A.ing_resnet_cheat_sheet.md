@@ -6,6 +6,13 @@
 
 각 요소는 **비유 → 수학적 근거 → 핵심(왜 이렇게 설계했는가) → 코드 좌표** 순서로 정리했습니다. 시간이 없으면 **핵심**만 읽어도 되고, 논문 수식이 안 읽히면 **비유**부터 보시면 됩니다.
 
+**Week 1은 §0, §1, §2만입니다.** §3(bottleneck), §4(stage/downsampling), §5(CIFAR 6n+2/small stem), §6(GAP)은 Week 2/3 내용입니다. 시작 순서는 [00_START_HERE](00_START_HERE.md).
+
+**Week 1 핵심 3문장**
+1. 잔차학습은 H(x) 대신 F(x)=H(x)−x를 학습해 F=0이라는 쉬운 해를 만든다.
+2. 차원이 같으면 identity, 다르면 Option A/B/C 중 하나로 맞춘다.
+3. degradation은 overfitting이 아니라 최적화 문제다.
+
 
 [source: sources/resnet-study/Week 1/A.ing_resnet_cheat_sheet.md]
 

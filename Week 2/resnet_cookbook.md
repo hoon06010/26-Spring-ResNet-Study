@@ -1,6 +1,6 @@
 # [A.ing](http://A.ing) ResNet CookBook
 
-각 절의 `> 허브:` 표기는 [논문 가이드](../Week%201/resnet_paper_guide.md)의 R 항목을 가리킵니다. 개념 요약은 [치트시트](../Week%201/A.ing_resnet_cheat_sheet.md), 자기점검은 [퀴즈](../Week%201/resnet_questions.md) 참고.
+각 절의 `> 허브:` 표기는 [논문 가이드](../Week%201/resnet_paper_guide.md)의 R 항목을 가리킵니다. 개념 요약은 [치트시트](../Week%201/A.ing_resnet_cheat_sheet.md), 자기점검은 [퀴즈](../Week%201/resnet_questions.md) 참고. Week 1의 시작 순서는 [00_START_HERE](../Week%201/00_START_HERE.md)이고, Week 1 퀴즈는 Q1~Q3입니다. Q4/Q5는 Week2 미리보기입니다.
 
 각 절 머리의 `> 대응:` 표기는 그 절이 담당하는 **치트시트 절 `[CS§n]`과 노트북 빈칸 `[N-k]`**입니다. 노트북에서 막히면 그 빈칸 번호로 여기 절을 찾으시면 됩니다.
 

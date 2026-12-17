@@ -4,6 +4,8 @@
 
 `> 근거:` 줄은 [퀴즈](resnet_questions.md)의 같은 문항과 동일한 좌표다 — 개념은 [치트시트](A.ing_resnet_cheat_sheet.md) `[CS§n]`, 구현은 [쿡북](../Week%202/resnet_cookbook.md) `[Cn-m]`, 코드는 노트북 `[N-k]`.
 
+**Week 1은 A1~A3입니다.** A4(bottleneck)/A5(6n+2)는 Week2 미리보기입니다. 시작 순서는 [00_START_HERE](00_START_HERE.md).
+
 
 [source: sources/resnet-study/Week 1/resnet_questions_sample_answer.md]
 
@@ -130,7 +132,13 @@ optimizer가 **‘학습하기 쉬운 형태’**로 문제를 풀게 만들며 
 
 ---
 
-## 4) Bottleneck block은 왜 필요하며, 왜 identity shortcut이 특히 중요해집니까?  `[A4]`
+## Week 2 미리보기 (Week 1에서는 풀지 않아도 됩니다)
+
+Bottleneck과 6n+2는 Week 2 구현에서 다룹니다. Week 1에서는 A1~A3만 확인하고, 아래 A4/A5는 Week 2 시작 전에 보세요.
+
+---
+
+## 4) Bottleneck block은 왜 필요하며, 왜 identity shortcut이 특히 중요해집니까?  `[A4]` — Week 2 미리보기
 
 > 허브: [R12]
 > 근거: [CS§3] · [C4-4]
@@ -160,7 +168,7 @@ time complexity와 model size가 크게 증가(논문 표현: doubled)할 수 �
 
 ---
 
-## 5) CIFAR-10에서 6n+2 규칙은 어떻게 나오며, 왜 shortcut을 identity로 고정했습니까?  `[A5]`
+## 5) CIFAR-10에서 6n+2 규칙은 어떻게 나오며, 왜 shortcut을 identity로 고정했습니까?  `[A5]` — Week 2 미리보기
 
 > 허브: [R15]
 > 근거: [CS§5] · [C5-1] [C5-2] · [N-18]~[N-23]

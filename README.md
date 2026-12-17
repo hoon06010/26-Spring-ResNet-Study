@@ -24,6 +24,7 @@ A.ing 주니어 트랙 ResNet 세션은 ResNet에 대한 근본적인 이해를 
 
 자료 4종(치트시트·쿡북·빈칸 노트북·퀴즈)은 각자 영어 논문만 참조하기 때문에, 논문을 못 읽으면 4개가 전부 파편이 됩니다.
 그래서 **논문 좌표 허브** [`Week 1/resnet_paper_guide.md`](Week%201/resnet_paper_guide.md)를 하나 두고 모든 자료가 그쪽을 가리킵니다.
+Week 1의 입구는 [00_START_HERE](Week%201/00_START_HERE.md)입니다. 이 문서가 무엇을 먼저, 어디까지 볼지 정합니다.
 
 ```text
             [허브] resnet_paper_guide.md
@@ -50,7 +51,7 @@ A.ing 주니어 트랙 ResNet 세션은 ResNet에 대한 근본적인 이해를 
 | 주차 | 단계 | 자료 | 세부 사항 |
 | --- | --- | --- | --- |
 | 0 | 준비 | [선수자료](Week%201/resnet_prerequisites.md) | MLP·최적화·활성화·BN·CNN 기초 점검 |
-| 1 | 스터디 | 논문, [허브](Week%201/resnet_paper_guide.md), [치트시트](Week%201/A.ing_resnet_cheat_sheet.md), [퀴즈](Week%201/resnet_questions.md) | 허브 R01~R05·R08·R10·R11을 논문과 나란히 읽고 퀴즈로 확인 |
+| 1 | 스터디 | [00_START_HERE](Week%201/00_START_HERE.md), [허브](Week%201/resnet_paper_guide.md), [치트시트](Week%201/A.ing_resnet_cheat_sheet.md), [퀴즈](Week%201/resnet_questions.md) | 시작 페이지의 2시간 코스대로 허브 R01~R05·R08·R10·R11만 읽고, 치트시트 §0~§2, 퀴즈 Q1~Q3로 확인. Q4/Q5는 Week2 미리보기 |
 | 2 | 구현 | [쿡북](Week%202/resnet_cookbook.md), [빈칸 노트북](Week%202/Aing_resnet_from_scratch_blank.ipynb) | 쿡북 가이드를 따라 빈칸 N-1~N-30을 직접 코딩 |
 | 3 | 실험 | [리그전 노트북](Week%203/Aing_league_ResNet_CIFAR10.ipynb) | 하이퍼파라미터 튜닝 및 리그전 |
 | 4 | 정리 | 실험 데이터 기록, 허브 R14·R02·R10 | 1등 팀의 전략 발표 및 로그 분석 |
@@ -65,12 +66,12 @@ https://arxiv.org/abs/1512.03385
 ├─ README.md
 ├─ rules.md                                   # 출석·결석·공결 규칙
 ├─ Week 1
+│    ├─ 00_START_HERE.md                      # Week 1 시작 지도 (먼저 이것)
 │    ├─ resnet_paper_guide.md                 # 허브. 논문 §1~§4.2의 R01~R17 좌표
 │    ├─ resnet_prerequisites.md               # 시작 전 딥러닝 배경
 │    ├─ A.ing_resnet_cheat_sheet.md           # 개념 정리 (§0~§6)
-│    ├─ A.ing_resnet_week1_appendix.md        # 1주차 부록
-│    ├─ resnet_questions.md                   # 퀴즈 Q1~Q5
-│    └─ resnet_questions_sample_answer.md     # 모범답안
+│    ├─ resnet_questions.md                   # 퀴즈 Q1~Q5 (Q4/Q5는 Week2 미리보기)
+│    └─ resnet_questions_sample_answer.md     # 모범답안 A1~A5 (A4/A5는 Week2 미리보기)
 ├─ Week 2
 │    ├─ resnet_cookbook.md                    # torch API 사용법 + 에러 디버깅 표
 │    ├─ Aing_resnet_from_scratch_blank.ipynb  # 빈칸 N-1~N-30
