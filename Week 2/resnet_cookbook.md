@@ -62,13 +62,13 @@ Q4/Q5와 A4/A5는 bottleneck/6n+2라서 Week2 미리보기입니다. Week1에서
 import torch, torch.nn as nn
 
 class TinyBlock(nn.Module):
-    def __init__(self, c):          # ① 부품을 “만들어 두는” 곳
+    def __init__(self, c):          # ① 부품을 "만들어 두는" 곳
         super().__init__()          #    반드시 첫 줄. 빠뜨리면 에러가 납니다
         self.mix  = nn.Conv2d(c, c, kernel_size=3, padding=1, bias=False)
         self.norm = nn.BatchNorm2d(c)
         self.act  = nn.ReLU(inplace=True)
 
-    def forward(self, x):           # ② 만들어 둔 부품을 “쓰는” 곳
+    def forward(self, x):           # ② 만들어 둔 부품을 "쓰는" 곳
         h = self.mix(x)             #    self.mix 가 함수처럼 호출됩니다
         h = self.norm(h)
         h = self.act(h)
@@ -184,6 +184,22 @@ BN은 채널별로 입력의 평균과 분산을 조절해 학습 속도를 높�
 자료 좌표: [C3-1] [C3-3] [C3-4] [N-11]~[N-15], 논문 R09/R06, 치트시트 §2.
 
 ### 3. ReLU  `[C3-3]`
+
+`ReLU(x) = max(0, x)`입니다.
+
+```
+        y
+        ^
+      3 |                    /
+      2 |                  /
+      1 |                /
+      0 |______________/
+        +------------------------> x
+       -3   -2   -1   0    1   2   3
+
+  x <  0 : y = 0   (기울기 0, 평평)
+  x >= 0 : y = x   (기울기 1, 45도 직선)
+```
 
 ReLU는 음수를 0으로, 양수를 그대로 통과시킵니다. 음수 구간은 전부 0으로 눌리면서 비선형성이 생기지만, 서로 다른 음수가 모두 0이 되어 정보 손실이 생기고 gradient도 0이 됩니다. 양수 구간은 `y=x`인 항등함수라 정보는 보존되지만, 이 구간만 쓰이면 선형 함수와 다를 게 없어 비선형성을 학습하지 못합니다. 이 trade-off의 위치를 조절하는 것이 앞단의 BatchNorm입니다.
 
